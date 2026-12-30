@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Transportes Sandoval Favicon">
+  <defs>
+    <linearGradient id="gradTS" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#EA580C"/>
+    </linearGradient>
+    <linearGradient id="gradBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1F3A"/>
+      <stop offset="100%" stop-color="#122844"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Fondo redondeado -->
+  <rect width="64" height="64" rx="12" fill="url(#gradBg)"/>
+
+  <!-- Borde sutil dorado -->
+  <rect width="64" height="64" rx="12" fill="none" stroke="url(#gradTS)" stroke-width="2" opacity="0.5"/>
+
+  <!-- Letra T -->
+  <text x="10" y="46"
+        font-family="Montserrat,'Segoe UI',Arial,sans-serif"
+        font-weight="800"
+        font-size="38"
+        fill="url(#gradTS)">T</text>
+
+  <!-- Letra S -->
+  <text x="33" y="46"
+        font-family="'Brush Script MT',cursive"
+        font-weight="700"
+        font-size="36"
+        fill="#ffffff">S</text>
+
+  <!-- Línea decorativa inferior -->
+  <line x1="8" y1="52" x2="56" y2="52" stroke="url(#gradTS)" stroke-width="2" stroke-linecap="round" opacity="0.6"/>
+</svg>

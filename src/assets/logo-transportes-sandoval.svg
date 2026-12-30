@@ -1,0 +1,32 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" role="img" aria-label="Transportes Sandoval">
+  <defs>
+    <!-- Degradado para 'Sandoval' -->
+    <linearGradient id="gradSandoval" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#EA580C"/>
+    </linearGradient>
+    <style>
+      .brand-sans {
+        font-family: Poppins, Montserrat, "Segoe UI", Roboto, Arial, sans-serif;
+        font-weight: 800; /* bold fuerte */
+        letter-spacing: 0.08em;
+      }
+      .brand-script {
+        font-family: "Pacifico", "Lobster", "Brush Script MT", cursive;
+        font-weight: 700;
+      }
+    </style>
+  </defs>
+
+  <!-- TRANSPORTES -->
+  <text x="50%" y="95" text-anchor="middle"
+        class="brand-sans"
+        font-size="72" fill="#0F172A">TRANSPORTES</text>
+
+  <!-- Sandoval -->
+  <text x="50%" y="210" text-anchor="middle"
+        class="brand-script"
+        font-size="150" fill="url(#gradSandoval)">Sandoval</text>
+</svg>
+
